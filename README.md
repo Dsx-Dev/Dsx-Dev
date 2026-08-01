@@ -68,12 +68,12 @@ Mi arte es la base de mi creatividad. Aquí un poco de lo que pinto en Bogotá:
 ## 📊 Mis estadísticas
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DsxDev&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DsxDev&layout=compact&theme=radical&hide_border=true&exclude_repo=nombre-de-repo-con-php" alt="Top Languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=DsxDev&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DsxDev&layout=compact&theme=radical&hide_border=true&count_private=true" alt="Top Languages" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DsxDev&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=DsxDev&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <br/>
