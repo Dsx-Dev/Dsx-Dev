@@ -17,7 +17,6 @@ Vivo en Bogotá, donde pinto mi carácter en las calles y mi lógica en las lín
 Mi arte es la base de mi creatividad. Aquí un poco de lo que pinto en Bogotá:
 
 <p align="center">
-  <!-- REEMPLAZA LA URL DE ABAJO CON EL ENLACE DE TU FOTO DE GITHUB -->
   <img src="https://avatars.githubusercontent.com/u/199509532?v=4" alt="Grafiti por DsxDev" width="60%" style="border-radius: 10px;">
 </p>
 
@@ -26,13 +25,22 @@ Mi arte es la base de mi creatividad. Aquí un poco de lo que pinto en Bogotá:
 ### 🛠️ Tecnologías y Conocimientos
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,react,ts,mysql,git,github,vscode,idea,kali&theme=dark" alt="Tecnologías DsxDev" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle OCI" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ" />
 </p>
 
-* **Backend:** Java, Spring Boot, Node.js
-* **Frontend:** React, TypeScript
+* **Backend & Frontend:** Java, Spring Boot, Node.js, React, TypeScript
 * **Bases de Datos:** SQL (Certificado por Oracle - OCI ☁️)
-* **Herramientas & IDEs:** Git, GitHub, VS Code, IntelliJ IDEA
+* **Herramientas & Entornos:** Git, GitHub, VS Code, IntelliJ IDEA
 * **Plus:** Conocimientos básicos en Ciberseguridad 🛡️
 
 ---
@@ -47,11 +55,11 @@ Mi arte es la base de mi creatividad. Aquí un poco de lo que pinto en Bogotá:
 ### 📊 Mis Estadísticas en GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DsxDev&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="DsxDev stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=DsxDev&show_icons=true&theme=radical&hide_border=true" alt="DsxDev stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DsxDev&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DsxDev&theme=radical&hide_border=true" alt="DsxDev-Streak" />
 </p>
 
 ---
