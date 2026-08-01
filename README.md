@@ -17,7 +17,8 @@ Vivo en Bogotá, donde pinto mi carácter en las calles y mi lógica en las lín
 Mi arte es la base de mi creatividad. Aquí un poco de lo que pinto en Bogotá:
 
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/199509532?v=4" alt="Grafiti por DsxDev" width="60%" style="border-radius: 10px;">
+  <!-- CAMBIA LO DE ABAJO POR EL ENLACE REAL DE TU FOTO SUBIDA A GITHUB -->
+  <img src="URL_DE_TU_IMAGEN_AQUI" alt="Grafiti por DsxDev" width="60%" style="border-radius: 10px;">
 </p>
 
 ---
@@ -30,10 +31,12 @@ Mi arte es la base de mi creatividad. Aquí un poco de lo que pinto en Bogotá:
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <br/>
   <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle OCI" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <br/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ" />
 </p>
