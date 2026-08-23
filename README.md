@@ -6,7 +6,7 @@
   <a href="https://www.linkedin.com/in/daniel-caro-dsx/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:dannycaro99@hotmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Open_to_Work-2EA043?style=for-the-badge&logo=briefcase&logoColor=white" alt="Open to Work" />
-  <img src="https://komarev.com/ghpvc/?username=DsxDev&style=for-the-badge&color=2b6fb5" alt="profile views" />
+  <img src="komarev.com/ghpvc/?username=DsxDev&style=for-the-badge&color=2b6fb5" alt="profile views" />
 </p>
 
 <br/>
@@ -21,10 +21,10 @@ Vivo en Bogotá, donde pinto mi carácter en las calles y mi lógica en las lín
 
 ## 🎨 Mi carácter en las calles
 
-Mi arte es la base de mi creatividad. Aquí un poco de lo que pinto en Bogotá:
+Mi arte es la base de mi creatividad. Esta es la ilustración que ahora me representa:
 
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/199509532?v=4" alt="Grafiti por DsxDev" width="55%" style="border-radius: 12px;" />
+  <img src="assets/dsx_mascota1.png" alt="DsxDev nueva ilustración de grafiti" width="45%" style="border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.3);" />
 </p>
 
 <br/>
